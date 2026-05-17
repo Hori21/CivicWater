@@ -1,0 +1,1 @@
+alert("Water Billing System Loaded Successfully");

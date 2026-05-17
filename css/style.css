@@ -1,0 +1,132 @@
+/* style.css - Unified Design System */
+:root {
+    --primary: #1e3a8a;        /* Consistent CivicWater Dark Blue */
+    --accent: #0ea5e9;         /* Sky Blue for highlights */
+    --primary-hover: #1e40af;
+    --bg-main: #f1f5f9;        /* Slightly darker slate bg for better contrast */
+    --card-bg: #ffffff;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --success: #22c55e;
+    --danger: #ef4444;         /* Red for Logout */
+    --radius: 12px;            /* Consistent rounded corners */
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Data Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #f8fafc;
+    text-align: left;
+    padding: 14px 15px;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+/* --- Navigation Buttons (The Fix) --- */
+
+.n-link {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease; /* Smooth animation timing */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Shared properties for the "Animated" buttons */
+.btn-nav {
+    border: 2px solid transparent;
+}
+
+.btn-nav:hover {
+    transform: translateY(-2px); /* Lift effect */
+}
+
+/* Specific Settings Styling */
+.btn-settings {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-settings:hover {
+    background-color: var(--primary);
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+}
+
+/* Specific Logout Styling (Matches Settings Animation) */
+.btn-logout {
+    color: var(--danger);
+    border-color: var(--danger);
+}
+
+.btn-logout:hover {
+    background-color: var(--danger);
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
+
+/* General Buttons */
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+}
